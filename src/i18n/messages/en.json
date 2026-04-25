@@ -1,0 +1,153 @@
+{
+  "brand": {
+    "name": "Carpe Diem Optical",
+    "tagline": "Seize Your Vision",
+    "logo": "CDO"
+  },
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "oem": "OEM/ODM",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "home": {
+    "hero": {
+      "line1": "Seize",
+      "line2": "Your",
+      "line3": "Vision",
+      "subtitle": "Premium B2B eyewear manufacturing from Wenzhou. Sunglasses, optical frames, and reading glasses — built to your brand.",
+      "cta": "Get a Quote",
+      "ctaSecondary": "View Catalog",
+      "socialProof": "Trusted by 500+ buyers worldwide"
+    },
+    "stats": {
+      "years": "15+",
+      "yearsLabel": "Years",
+      "clients": "500+",
+      "clientsLabel": "Clients",
+      "models": "200+",
+      "modelsLabel": "Models",
+      "countries": "50+",
+      "countriesLabel": "Countries"
+    },
+    "featured": {
+      "title": "Our Collections",
+      "sunglasses": {
+        "title": "Sunglasses",
+        "desc": "Fashion and sports with UV400 protection. Acetate, metal, and TR90.",
+        "cta": "Browse"
+      },
+      "optical": {
+        "title": "Optical Frames",
+        "desc": "Prescription-ready in acetate, titanium, and stainless steel.",
+        "cta": "Browse"
+      },
+      "reading": {
+        "title": "Reading Glasses",
+        "desc": "Spring hinges, custom powers +1.0 to +4.0, comfortable fit.",
+        "cta": "Browse"
+      }
+    },
+    "benefits": {
+      "title": "Why Carpe Diem",
+      "items": {
+        "uv": { "title": "UV400 Protection", "desc": "All sunglasses certified UV400 lens protection standard." },
+        "moq": { "title": "Low MOQ", "desc": "Start from 300 pieces per model. Flexible quantities." },
+        "samples": { "title": "15-Day Samples", "desc": "Fast sample production and shipping for verification." },
+        "branding": { "title": "Custom Branding", "desc": "Full OEM/ODM with your logo, colors, and packaging." },
+        "shipping": { "title": "Global Shipping", "desc": "Door-to-door logistics to 50+ countries worldwide." },
+        "qc": { "title": "Quality Control", "desc": "100% inspection before shipment. Zero-defect commitment." }
+      }
+    },
+    "process": {
+      "title": "How It Works",
+      "step1": { "title": "Browse", "desc": "Explore 200+ models across sunglasses, optical, and reading." },
+      "step2": { "title": "Inquire", "desc": "Send your specs — models, quantities, custom requirements." },
+      "step3": { "title": "Sample", "desc": "We ship samples for quality inspection before production." },
+      "step4": { "title": "Deliver", "desc": "Production, QC, and global shipping — handled end to end." }
+    },
+    "oem": {
+      "title": "OEM / ODM",
+      "subtitle": "Your Brand. Your Design. Our Craft.",
+      "desc": "From concept to delivery — custom logos, materials, colors, and packaging built to your exact specs.",
+      "cta": "Learn More"
+    },
+    "cta": {
+      "title": "Ready to Source?",
+      "subtitle": "Factory-direct pricing on premium eyewear. MOQ from 300 pcs.",
+      "cta": "Contact Us"
+    }
+  },
+  "products": {
+    "title": "Our Products",
+    "subtitle": "Browse 200+ frame models. Filter by category, material, color, and style.",
+    "allCategories": "All Categories",
+    "sunglasses": "Sunglasses",
+    "opticalFrames": "Optical Frames",
+    "readingGlasses": "Reading Glasses",
+    "filterBy": "Filter by",
+    "material": "Material",
+    "color": "Color",
+    "style": "Style",
+    "allMaterials": "All Materials",
+    "allColors": "All Colors",
+    "allStyles": "All Styles",
+    "sortBy": "Sort by",
+    "latest": "Latest",
+    "popular": "Popular",
+    "noProducts": "No products found.",
+    "inquiry": "Inquiry",
+    "viewDetails": "View Details"
+  },
+  "oemOdm": {
+    "title": "OEM / ODM Service",
+    "subtitle": "Your Brand. Your Design. Our Craft.",
+    "heroDesc": "From concept to delivery — custom logos, materials, colors, and packaging built to your exact specs.",
+    "service1": { "title": "Custom Design", "desc": "Frames tailored to your brand identity and market." },
+    "service2": { "title": "Material Sourcing", "desc": "Premium acetate, titanium, TR90 from trusted suppliers." },
+    "service3": { "title": "Lens Technology", "desc": "UV400, polarized, photochromic, and prescription lenses." },
+    "service4": { "title": "Packaging", "desc": "Custom cases, cloths, boxes, retail-ready solutions." }
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "15+ years of eyewear manufacturing from Wenzhou, China."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Factory-direct pricing and custom quotes for your eyewear project.",
+    "form": {
+      "name": "Company Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "country": "Country",
+      "interest": "Product Interest",
+      "message": "Message",
+      "submit": "Send Inquiry"
+    },
+    "info": {
+      "email": "Email",
+      "phone": "Phone",
+      "address": "Address"
+    }
+  },
+  "footer": {
+    "description": "Premium B2B eyewear manufacturing from Wenzhou. Factory-direct. Custom branding. Global shipping.",
+    "quickLinks": "Quick Links",
+    "contact": "Contact",
+    "email": "Email",
+    "phone": "Phone",
+    "address": "Address",
+    "rights": "All rights reserved.",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "back": "Back"
+  }
+}

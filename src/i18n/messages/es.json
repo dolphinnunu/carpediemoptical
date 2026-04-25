@@ -1,0 +1,153 @@
+{
+  "brand": {
+    "name": "Carpe Diem Optical",
+    "tagline": "Atrapa Tu Visión",
+    "logo": "CDO"
+  },
+  "nav": {
+    "home": "Inicio",
+    "products": "Productos",
+    "oem": "OEM/ODM",
+    "about": "Nosotros",
+    "contact": "Contacto"
+  },
+  "home": {
+    "hero": {
+      "line1": "Atrapa",
+      "line2": "Tu",
+      "line3": "Visión",
+      "subtitle": "Fabricación B2B de gafas premium desde Wenzhou. Gafas de sol, monturas ópticas y gafas de lectura — para su marca.",
+      "cta": "Solicitar Presupuesto",
+      "ctaSecondary": "Ver Catálogo",
+      "socialProof": "Más de 500 compradores confían en nosotros"
+    },
+    "stats": {
+      "years": "15+",
+      "yearsLabel": "Años",
+      "clients": "500+",
+      "clientsLabel": "Clientes",
+      "models": "200+",
+      "modelsLabel": "Modelos",
+      "countries": "50+",
+      "countriesLabel": "Países"
+    },
+    "featured": {
+      "title": "Nuestras Colecciones",
+      "sunglasses": {
+        "title": "Gafas de Sol",
+        "desc": "Moda y deporte con protección UV400. Acetato, metal y TR90.",
+        "cta": "Ver"
+      },
+      "optical": {
+        "title": "Monturas Ópticas",
+        "desc": "Listas para receta en acetato, titanio y acero inoxidable.",
+        "cta": "Ver"
+      },
+      "reading": {
+        "title": "Gafas de Lectura",
+        "desc": "Bisagras de resorte, potencias +1.0 a +4.0, ajuste cómodo.",
+        "cta": "Ver"
+      }
+    },
+    "benefits": {
+      "title": "Por Qué Carpe Diem",
+      "items": {
+        "uv": { "title": "Protección UV400", "desc": "Todas las gafas de sol certificadas con protección UV400." },
+        "moq": { "title": "Pedido Mínimo Bajo", "desc": "Desde 300 piezas por modelo. Cantidades flexibles." },
+        "samples": { "title": "Muestras en 15 Días", "desc": "Producción y envío rápido de muestras para verificación." },
+        "branding": { "title": "Marca Personalizada", "desc": "OEM/ODM completo con su logo, colores y empaque." },
+        "shipping": { "title": "Envío Global", "desc": "Logística puerta a puerta a más de 50 países." },
+        "qc": { "title": "Control de Calidad", "desc": "Inspección del 100% antes del envío. Compromiso cero defectos." }
+      }
+    },
+    "process": {
+      "title": "Cómo Funciona",
+      "step1": { "title": "Explorar", "desc": "Más de 200 modelos en gafas de sol, ópticas y lectura." },
+      "step2": { "title": "Consultar", "desc": "Envíe sus especificaciones — modelos, cantidades, requisitos." },
+      "step3": { "title": "Muestra", "desc": "Le enviamos muestras para inspección antes de la producción." },
+      "step4": { "title": "Entregar", "desc": "Producción, control de calidad y envío global — de principio a fin." }
+    },
+    "oem": {
+      "title": "OEM / ODM",
+      "subtitle": "Su Marca. Su Diseño. Nuestra Experiencia.",
+      "desc": "Desde el concepto hasta la entrega — logos, materiales, colores y empaques personalizados según sus especificaciones.",
+      "cta": "Saber Más"
+    },
+    "cta": {
+      "title": "¿Listo para Comprar?",
+      "subtitle": "Precios directos de fábrica. Pedido mínimo desde 300 piezas.",
+      "cta": "Contáctenos"
+    }
+  },
+  "products": {
+    "title": "Nuestros Productos",
+    "subtitle": "Más de 200 modelos. Filtre por categoría, material, color y estilo.",
+    "allCategories": "Todas",
+    "sunglasses": "Gafas de Sol",
+    "opticalFrames": "Monturas Ópticas",
+    "readingGlasses": "Gafas de Lectura",
+    "filterBy": "Filtrar por",
+    "material": "Material",
+    "color": "Color",
+    "style": "Estilo",
+    "allMaterials": "Todos",
+    "allColors": "Todos",
+    "allStyles": "Todos",
+    "sortBy": "Ordenar",
+    "latest": "Recientes",
+    "popular": "Populares",
+    "noProducts": "No se encontraron productos.",
+    "inquiry": "Consultar",
+    "viewDetails": "Ver Detalles"
+  },
+  "oemOdm": {
+    "title": "Servicio OEM / ODM",
+    "subtitle": "Su Marca. Su Diseño. Nuestra Experiencia.",
+    "heroDesc": "Desde el concepto hasta la entrega — logos, materiales, colores y empaques personalizados según sus especificaciones.",
+    "service1": { "title": "Diseño Personalizado", "desc": "Monturas adaptadas a su marca y mercado." },
+    "service2": { "title": "Materiales Premium", "desc": "Acetato, titanio, TR90 de proveedores de confianza." },
+    "service3": { "title": "Tecnología de Lentes", "desc": "UV400, polarizados, fotocrómicos y receta." },
+    "service4": { "title": "Empaque", "desc": "Estuches, paños, cajas, soluciones retail." }
+  },
+  "about": {
+    "title": "Sobre Nosotros",
+    "subtitle": "Más de 15 años fabricando gafas desde Wenzhou, China."
+  },
+  "contact": {
+    "title": "Contáctenos",
+    "subtitle": "Precios directos de fábrica y presupuestos personalizados.",
+    "form": {
+      "name": "Empresa",
+      "email": "Correo",
+      "phone": "Teléfono",
+      "country": "País",
+      "interest": "Producto de Interés",
+      "message": "Mensaje",
+      "submit": "Enviar Consulta"
+    },
+    "info": {
+      "email": "Correo",
+      "phone": "Teléfono",
+      "address": "Dirección"
+    }
+  },
+  "footer": {
+    "description": "Fabricación B2B de gafas premium desde Wenzhou. Precios de fábrica. Marca personalizada. Envío global.",
+    "quickLinks": "Enlaces",
+    "contact": "Contacto",
+    "email": "Correo",
+    "phone": "Teléfono",
+    "address": "Dirección",
+    "rights": "Todos los derechos reservados.",
+    "legal": "Legal",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos de Servicio"
+  },
+  "common": {
+    "loading": "Cargando...",
+    "error": "Algo salió mal",
+    "submit": "Enviar",
+    "cancel": "Cancelar",
+    "back": "Volver"
+  }
+}
